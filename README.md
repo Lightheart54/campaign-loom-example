@@ -1,6 +1,6 @@
 # The Empty Ferry
 
-A small, finished example campaign for Fractal Stories. Everything in it is made up for this example: the town, the people, the players' names and the dates.
+A small, finished example campaign for Campaign Loom. Everything in it is made up for this example: the town, the people, the players' names and the dates.
 
 **Players, stop here.** The files hold the GM's secrets.
 
@@ -12,14 +12,14 @@ Two sessions have been played and debriefed. The third, *Low water*, is planned 
 
 ## Open it in the app
 
-You need [Fractal Stories](https://github.com/Lightheart54/fractal-stories). Its README says how to set it up.
+You need [Campaign Loom](https://github.com/Lightheart54/campaign-loom). Its README says how to set it up.
 
 For a copy of your own, choose **Try the example** on the app's first page. You can change anything in it, and keep it in a private repository if you connect GitHub.
 
 To try things out and change nothing, clone the example into `library`, then start a throwaway copy from the app's folder:
 
 ```
-git clone https://github.com/Lightheart54/fractal-stories-example library/fractal-stories-example
+git clone https://github.com/Lightheart54/campaign-loom-example library/campaign-loom-example
 dotnet run --project app --launch-profile example
 ```
 
@@ -59,6 +59,6 @@ The oddities in this list are there on purpose, so please keep them. The app's t
 
 ## License
 
-[CC0 1.0](LICENSE). Use, change and share any of it, for anything, without asking or giving credit. That covers the text, the picture and the made-up names. Fractal Stories itself is a separate project and isn't covered.
+[CC0 1.0](LICENSE). Use, change and share any of it, for anything, without asking or giving credit. That covers the text, the picture and the made-up names. Campaign Loom itself is a separate project and isn't covered.
 
-It was written with Claude, as an example for Fractal Stories.
+It was written with Claude, as an example for Campaign Loom.
