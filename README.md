@@ -1,6 +1,6 @@
 # The Empty Ferry
 
-A small, finished example campaign for GM Studio. Everything in it is made up for this example: the town, the people, the players' names and the dates.
+A small, finished example campaign for Fractal Stories. Everything in it is made up for this example: the town, the people, the players' names and the dates.
 
 **Players, stop here.** The files hold the GM's secrets.
 
@@ -12,18 +12,18 @@ Two sessions have been played and debriefed. The third, *Low water*, is planned 
 
 ## Open it in the app
 
-You need [GM Studio](https://github.com/Lightheart54/gm-studio) and its `library` folder, which sits inside the app's folder. GM Studio's own repository is private for now, so that link only works if you've been given access. Without it, you can still read the files here as plain text.
+You need [Fractal Stories](https://github.com/Lightheart54/fractal-stories). Its README says how to set it up.
+
+For a copy of your own, choose **Try the example** on the app's first page. You can change anything in it, and keep it in a private repository if you connect GitHub.
 
 To try things out and change nothing, clone the example into `library`, then start a throwaway copy from the app's folder:
 
 ```
-git clone https://github.com/Lightheart54/gm-studio-example library/gm-studio-example
+git clone https://github.com/Lightheart54/fractal-stories-example library/fractal-stories-example
 dotnet run --project app --launch-profile example
 ```
 
 It opens at http://localhost:5211. Each start is a fresh copy, and it is deleted when the app stops.
-
-To keep your changes, fork this repository and clone your fork into `library` instead. Then start the app as usual and choose **The Empty Ferry** in the list. Sync sends your changes to your fork. A fork of a public repository is public too, so don't put a real campaign's secrets in it.
 
 ## What to look at
 
@@ -59,6 +59,6 @@ The oddities in this list are there on purpose, so please keep them. The app's t
 
 ## License
 
-[CC0 1.0](LICENSE). Use, change and share any of it, for anything, without asking or giving credit. That covers the text, the picture and the made-up names. GM Studio itself is a separate project and isn't covered.
+[CC0 1.0](LICENSE). Use, change and share any of it, for anything, without asking or giving credit. That covers the text, the picture and the made-up names. Fractal Stories itself is a separate project and isn't covered.
 
-It was written with Claude, as an example for GM Studio.
+It was written with Claude, as an example for Fractal Stories.
