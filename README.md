@@ -41,8 +41,7 @@ It opens at http://localhost:5211. Each start is a fresh copy, and it is deleted
 | Prep saved for later | *Greywater*: the reedback's nest |
 | Dropped entries | *Old Hob* and *The empty ferry* |
 | One entry on two pages | *Cass Reed* and *Lisbet Carrow*: Cass offers to guide the party |
-| A table on two pages, a map, a handout and a stat block | **Everything of one kind**, in the left column |
-| Rules that aren't on a page yet | *Rising water*, under **Rules** |
+| A table to roll on, on two pages | *What washes up*, on *The bell under the water* and *Greywater* |
 | A link to a page that doesn't exist yet | *The Heron Inn*, on *Cass Reed* |
 | A page color too dark to read, which the app lightens | *Bran* |
 | A field the GM added | *Cass Reed*: voice |
@@ -54,9 +53,9 @@ The oddities in this list are there on purpose, so please keep them. The app's t
 
 | Where | What |
 |:--|:--|
-| `threads/` | Stories, characters, places and items |
+| `threads/` | Stories, characters, maps, handouts and other pages |
 | `sessions/` | The three sessions |
-| `entries/` | Everything written about them, one file each, with the stat block, table, map, handout and rules |
+| `entries/` | Everything written about them, one file each |
 | `images/` | Pictures |
 | `topics.md` | The folders in the left column |
 

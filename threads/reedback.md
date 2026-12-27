@@ -1,13 +1,11 @@
 ---
-type: entry
-on:
-- threads/greywater
-kind: stat-block
+type: stat-block
 title: Reedback
-was: threads/reedback
+summary: A marsh hunter the size of a cart, with reeds growing along its back. It looks like a bank until it moves.
+status: open
+links:
+- threads/greywater
 ---
-A marsh hunter the size of a cart, with reeds growing along its back. It looks like a bank until it moves.
-
 **AC** 13 **HP** 52 **Speed** 20 ft., swim 40 ft.
 
 **STR** 17 (+3) · **DEX** 12 (+1) · **CON** 15 (+2) · **INT** 2 (−4) · **WIS** 13 (+1) · **CHA** 5 (−3)
