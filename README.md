@@ -12,7 +12,7 @@ Two sessions have been played and debriefed. The third, *Low water*, is planned 
 
 ## Open it in the app
 
-You need GM Studio and its `library` folder, which sits inside the app's folder.
+You need [GM Studio](https://github.com/Lightheart54/gm-studio) and its `library` folder, which sits inside the app's folder. GM Studio's own repository is private for now, so that link only works if you've been given access. Without it, you can still read the files here as plain text.
 
 To try things out and change nothing, clone the example into `library`, then start a throwaway copy from the app's folder:
 
@@ -23,7 +23,7 @@ dotnet run --project app --launch-profile example
 
 It opens at http://localhost:5211. Each start is a fresh copy, and it is deleted when the app stops.
 
-To work on the example itself, start the app as usual and choose **The Empty Ferry** in the list. Changes you make there are real, and Sync sends them to this repository.
+To keep your changes, fork this repository and clone your fork into `library` instead. Then start the app as usual and choose **The Empty Ferry** in the list. Sync sends your changes to your fork. A fork of a public repository is public too, so don't put a real campaign's secrets in it.
 
 ## What to look at
 
@@ -56,3 +56,9 @@ The oddities in this list are there on purpose, so please keep them. The app's t
 | `entries/` | Everything written about them, one file each |
 | `images/` | Pictures |
 | `topics.md` | The folders in the left column |
+
+## License
+
+[CC0 1.0](LICENSE). Use, change and share any of it, for anything, without asking or giving credit. That covers the text, the picture and the made-up names. GM Studio itself is a separate project and isn't covered.
+
+It was written with Claude, as an example for GM Studio.
