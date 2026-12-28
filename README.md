@@ -37,6 +37,10 @@ It opens at http://localhost:5211. Each start is a fresh copy, and it is deleted
 | Canon marked before play, with its flag | *Cass Reed*: where she was born |
 | Something that happened but the party doesn't know | *Cass Reed*: the lamp signal |
 | A lie. That she said it is canon, and the truth is a separate entry | *Cass Reed*: being asleep, and cutting the rope |
+| A brainstorm with Claude, only partly put in its place | *Who else was awake that night?*, under Brainstorms |
+| Something to put in its place yourself: a new character, a stat block, and an idea close to one that is already there | The same brainstorm, then **Organize this** |
+| A finished brainstorm that was put away | **Show archived**, under Brainstorms: *Why does the bell ring?* |
+| One idea that connects two characters | *Cass Reed* and *Edda Pike*: Cass owes Edda |
 | Prep that needs another look, because what it was built on changed | *Old Hob* |
 | Prep saved for later | *Greywater*: the reedback's nest |
 | Dropped entries | *Old Hob* and *The empty ferry* |
@@ -53,9 +57,10 @@ The oddities in this list are there on purpose, so please keep them. The app's t
 
 | Where | What |
 |:--|:--|
-| `threads/` | Stories, characters, maps, handouts and other pages |
+| `threads/` | Stories, characters, places and items |
 | `sessions/` | The three sessions |
-| `entries/` | Everything written about them, one file each |
+| `brainstorms/` | The two brainstorms. What was said in them is in `entries/` |
+| `entries/` | Everything written about them, one file each, with stat blocks, tables, maps, handouts and rules |
 | `images/` | Pictures |
 | `topics.md` | The folders in the left column |
 
