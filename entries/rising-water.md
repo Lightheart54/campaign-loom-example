@@ -1,9 +1,11 @@
 ---
-type: rules
+type: entry
+kind: rules
 title: Rising water
-summary: How to run the tide coming in, round by round.
-status: open
+was: threads/rising-water
 ---
+How to run the tide coming in, round by round.
+
 Count rounds from when the tide turns.
 
 | Round | Water | Effect |
