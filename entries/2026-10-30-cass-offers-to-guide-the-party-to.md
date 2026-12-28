@@ -2,6 +2,7 @@
 type: entry
 on:
 - threads/cass-reed
+- threads/lisbet-carrow
 written: 2026-10-30T19:02:00
 state: prepped
 source: gm
